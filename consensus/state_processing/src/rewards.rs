@@ -43,7 +43,7 @@ pub fn calculate_reward_amounts(current_epoch: Epoch, config: &RewardConfig) -> 
     let ep = current_epoch.as_u64();
     let mut proposer_reward_amount;
 
-    if ep <= 54,000 {
+    if ep <= 54000 {
         proposer_reward_amount = 1_700_000_000;
     } else if ep <= 126000 {
         proposer_reward_amount = 1_300_000_000;
